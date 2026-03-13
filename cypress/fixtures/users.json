@@ -1,0 +1,11 @@
+{
+  "validUser":{
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "invalidUser":{
+    "username":"wrong@gmail.com",
+    "password": "123"
+   }
+
+}
